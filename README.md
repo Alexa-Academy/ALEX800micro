@@ -1,4 +1,4 @@
-# ALEX800micro
+# ALEX80micro
 Shield per Arduino UNO che permette di far funzionare un microprocessore Z80
 Arduino UNO shild with a Z80 processor  
   
